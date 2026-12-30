@@ -3,7 +3,7 @@
 Updated **SkillKwiz** Next.js marketing and assessment portal created for the **AOW Information Technology** assessment.
 
 - **Repository:** https://github.com/NeethishS/AOW-assesment
-- **Live Demo:** Vercel URL will be added after deployment.
+- **Live Demo:** https://aow-assesment-mocha.vercel.app/
 
 ## Completed Fixes & Improvements
 
