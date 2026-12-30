@@ -43,7 +43,7 @@ Updated **SkillKwiz** Next.js marketing and assessment portal created for the **
 
 ## Tech Stack
 *(Versions from `package.json`)*
-- **Framework:** Next.js `15.2.4` (App Router, Turbopack dev server)
+- **Framework:** Next.js `15.2.9` (App Router, Turbopack dev server)
 - **UI Library:** React `^19` / React DOM `^19`
 - **Language:** TypeScript `^5`
 - **Styling:** Tailwind CSS `^3.4.17` with `tailwindcss-animate` `^1.0.7`
